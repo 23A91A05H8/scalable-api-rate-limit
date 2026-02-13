@@ -1,0 +1,6 @@
+flask
+redis
+prometheus-client
+python-json-logger
+pytest
+pytest-cov
